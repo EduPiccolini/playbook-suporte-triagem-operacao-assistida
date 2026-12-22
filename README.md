@@ -24,6 +24,7 @@ operação assistida.
 
 ## Projetos Relacionados
 - [Auditoria de Consistência de Dados e Análise de SLAs (SQL)](https://github.com/EduPiccolini/sql-auditoria-dados-e-slas) — base simulada e consultas em PostgreSQL para detectar inconsistências e medir indicadores de fila/SLA.
+- [Analisador de Logs e Validador de Planilhas (Python 3)](https://github.com/EduPiccolini/python-analisador-logs-validacao-csv) — automação com biblioteca padrão do Python 3 para validar CSVs operacionais, resumir logs e gerar relatórios de apoio ao diagnóstico.
 
 ## Como Validar a Estrutura Localmente
 Execute a partir da raiz do repositório:
