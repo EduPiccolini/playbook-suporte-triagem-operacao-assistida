@@ -23,7 +23,7 @@ escalonar sem gargalos e manter comunicação previsível com o cliente.
   - Revalidar a correção definitiva em homologação antes de aplicar em produção.
 
 ## 4. Matriz de Escalonamento
-| Fila / Especialidade | Gatilho de Escalonamento | Evidências Obrigatórias no Handoff |
+| Fila / Especialidade | Gatilho de Escalonamento | Evidências Obrigatórias no Handoff / Passagem de bastão |
 | :--- | :--- | :--- |
 | **Banco de Dados / SQL** | Travamento, divergência de carga, inconsistência de dados | Chave/ID afetado, janela do incidente, consulta de leitura |
 | **Desenvolvimento / Produto** | Bug confirmado após checar uso e parametrização | Passos de reprodução, logs, versão/pacote, contorno ativo |
