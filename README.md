@@ -8,7 +8,7 @@ operação assistida.
 > genéricos, elaborados para fins de portfólio e padronização de processos.
 
 ## Objetivos
-- Padronizar a classificação de severidade (P0–P3) e a leitura de impacto operacional.
+- Padronizar a classificação de severidade (P1–P4) e a leitura de impacto operacional.
 - Definir critérios objetivos de diagnóstico, contorno, causa raiz e escalonamento.
 - Estruturar viradas de unidade (parametrização, testes e capacitação) com checklist.
 - Conduzir operação assistida com critérios claros de encerramento e transição ao N1/N2.
