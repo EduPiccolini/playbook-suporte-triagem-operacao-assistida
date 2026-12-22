@@ -10,16 +10,18 @@ jobs:
   validar:
     runs-on: ubuntu-latest
     steps:
-      # Baixa os arquivos do repositório no runner.
+      # Linha v7 do checkout (ESM/compatível com runners atuais; sem mudar inputs básicos).
       - name: Checkout do repositório
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      # Disponibiliza Python 3 da biblioteca padrão (sem pip/dependências).
+      # Linha v7 do setup-python (mantém inputs/comportamento para instalar Python 3).
       - name: Configurar Python 3
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
-      # Roda o mesmo validador local; exit code != 0 marca o check como falho.
+      # Executa o validador da biblioteca padrão do Python 3.
       - name: Executar validador do playbook
-        run: python3 scripts/validar_playbook.py
+        run: |
+          python3 --version
+          python3 scripts/validar_playbook.py
