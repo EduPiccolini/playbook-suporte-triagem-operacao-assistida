@@ -1,0 +1,25 @@
+name: Validar Playbook
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      # Baixa os arquivos do repositório no runner.
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      # Disponibiliza Python 3 da biblioteca padrão (sem pip/dependências).
+      - name: Configurar Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Roda o mesmo validador local; exit code != 0 marca o check como falho.
+      - name: Executar validador do playbook
+        run: python3 scripts/validar_playbook.py
