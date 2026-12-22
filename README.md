@@ -22,6 +22,9 @@ operação assistida.
 - `templates/modelo-comunicacao-incidente.md` — templates de abertura, atualização e resolução.
 - `scripts/validar_playbook.py` — validador em Python 3 (biblioteca padrão) da estrutura v1.
 
+## Projetos Relacionados
+- [Auditoria de Consistência de Dados e Análise de SLAs (SQL)](https://github.com/EduPiccolini/sql-auditoria-dados-e-slas) — base simulada e consultas em PostgreSQL para detectar inconsistências e medir indicadores de fila/SLA.
+
 ## Como Validar a Estrutura Localmente
 Execute a partir da raiz do repositório:
 
